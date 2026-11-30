@@ -1,5 +1,6 @@
 import math
 import pickle
+import typing as t
 
 from running_stats.running_stats import RunningMeanVar
 
@@ -35,8 +36,9 @@ FILE_2 = {
 }
 
 
-def _assert_same(expected: object, actual: object, path: str = "") -> None:
+def _assert_same(expected: t.Any, actual: t.Any, path: str = "") -> None:
     """Assert that nested dicts are equal, with keys in the same order and floats almost equal."""
+    assert type(expected) is type(actual)
     if isinstance(expected, dict):
         assert list(expected) == list(actual), path
         for key in expected:
