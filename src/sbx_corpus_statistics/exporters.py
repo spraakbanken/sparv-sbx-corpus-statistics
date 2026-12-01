@@ -1,13 +1,11 @@
 """Sparv exporter computing corpus statistics."""
 
 import dataclasses
-import gzip
 import json
 import locale
 import math
 import operator
 import os
-import pickle
 import typing as t
 from collections import defaultdict
 from collections.abc import Iterable
@@ -20,11 +18,12 @@ from sparv.api import (
     AllSourceFilenames,
     Annotation,
     AnnotationAllSourceFiles,
+    AnnotationDataAllSourceFiles,
     Corpus,
     Export,
     ExportAnnotations,
     ExportAnnotationsAllSourceFiles,
-    ExportInput,
+    OutputData,
     SourceAnnotations,
     SourceAnnotationsAllSourceFiles,
     SourceFilename,
@@ -588,13 +587,17 @@ def _count_source_file(source_file: str, selection: _Selection, token: Any) -> _
     return counts
 
 
-@exporter("Statistics counts for one source file, used by stat_highlights")
+# @exporter("Statistics counts for one source file, used by stat_highlights")
+@sparv_api.annotator("Statistics counts for one source file, used by stat_highlights")
 def stat_counts(
     source_file: SourceFilename = SourceFilename(),
     token: Annotation = Annotation("<token>"),
     export_annotations: ExportAnnotations = ExportAnnotations("export.annotations"),
     source_annotations: SourceAnnotations = SourceAnnotations("export.source_annotations"),
-    out: Export = Export("sbx_corpus_statistics.stat_counts/{file}.pickle.gz"),
+    # out: Export = Export("sbx_corpus_statistics.stat_counts/{file}.pickle.gz"),
+    out: OutputData = OutputData(
+        "sbx_corpus_statistics.stat_counts", description="Statistics count for one source file"
+    ),
 ) -> None:
     """Count values and collect stats for one source file, so that source files can be counted in parallel."""
     annotation_list, _, export_names = util.export.get_annotation_names(
@@ -604,10 +607,11 @@ def stat_counts(
         token_name=token.name,
     )
     counts = _count_source_file(source_file, _select_attributes(annotation_list, token.name, export_names), token)
-    out_path = Path(out)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    with gzip.open(out_path, "wb", compresslevel=6) as fp:
-        pickle.dump(counts.to_plain(), fp, protocol=pickle.HIGHEST_PROTOCOL)
+    out.write(counts.to_plain())
+    # out_path = Path(out)
+    # out_path.parent.mkdir(parents=True, exist_ok=True)
+    # with gzip.open(out_path, "wb", compresslevel=6) as fp:
+    #     pickle.dump(counts.to_plain(), fp, protocol=pickle.HIGHEST_PROTOCOL)
 
 
 @exporter("Statistics highlights")
@@ -622,7 +626,7 @@ def stat_highlights(
     export_annotations: ExportAnnotationsAllSourceFiles = ExportAnnotationsAllSourceFiles("export.annotations"),
     source_annotations: SourceAnnotationsAllSourceFiles = SourceAnnotationsAllSourceFiles("export.source_annotations"),
     # word: AnnotationAllSourceFiles = AnnotationAllSourceFiles("[export]"),
-    counts: ExportInput = ExportInput("sbx_corpus_statistics.stat_counts/{file}.pickle.gz", all_files=True),
+    counts: AnnotationDataAllSourceFiles = AnnotationDataAllSourceFiles("sbx_corpus_statistics.stat_counts"),
     out_highlights_en: Export = Export("sbx_corpus_statistics.stat_highlights/stat_highlights_en_[metadata.id].md"),
     out_highlights_sv: Export = Export("sbx_corpus_statistics.stat_highlights/stat_highlights_sv_[metadata.id].md"),
     out_all: Export = Export("sbx_corpus_statistics.stat_highlights/all_stats_[metadata.id].json"),
@@ -658,11 +662,15 @@ def stat_highlights(
 
     # Merge the counts of all source files, in the order of the source files
     total = _Counts()
-    count_files = [counts.replace("{file}", source_file) for source_file in source_files]
-    for count_file in count_files:
-        with gzip.open(count_file, "rb") as fp:
-            total.merge(pickle.load(fp))
+    for source_file in source_files:
+        source_count = counts(source_file).read()
+        total.merge(source_count)
         logger.progress()
+    # count_files = [counts.replace("{file}", source_file) for source_file in source_files]
+    # for count_file in count_files:
+    #     with gzip.open(count_file, "rb") as fp:
+    #         total.merge(pickle.load(fp))
+    #     logger.progress()
     freqs = total.freqs
     stats = total.stats
     all_attribute_stats = total.attribute_stats
