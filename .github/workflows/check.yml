@@ -124,6 +124,8 @@ jobs:
           python-version: ${{ env.MINIMUM_PYTHON_VERSION }}
       - name: prek run
         uses: j178/prek-action@44924fe9ef4a6f88253c4b6b1bf11c689d3ce53d # v3.1.0
+        with:
+          extra-args: "--all-files --no-group lock"
 
   # https://github.com/marketplace/actions/alls-green#why used for branch protection checks
   check-check:
