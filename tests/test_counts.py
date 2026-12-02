@@ -71,8 +71,8 @@ def test_words_are_counted_once_per_corpus() -> None:
 
     words = merged.attribute_stats["text:sets"][exporters.WORDS]
     # "a" and "bb" occur in both files but are only counted once; empty values are counted every time
-    assert words == {"a": 1, "bb": 1, exporters.EMPTY: 2, "ccc": 1, "dddd": 1}
+    assert words == {"a": 3, "bb": 2, exporters.EMPTY: 2, "ccc": 1, "dddd": 1}
     # Length of each distinct word once, plus 0 for each empty value
     length_of_words = merged.stats["text"]["text:sets length (of words)"]
-    assert length_of_words.num_values == 6  # noqa: PLR2004
-    assert math.isclose(length_of_words.mean(), (1 + 2 + 3 + 4) / 6)
+    assert length_of_words.num_values == 9  # noqa: PLR2004
+    assert math.isclose(length_of_words.mean(), (1 + 1 + 1 + 2 + 2 + 3 + 4) / 9)

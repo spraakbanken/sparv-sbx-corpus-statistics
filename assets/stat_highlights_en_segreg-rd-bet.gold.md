@@ -8,7 +8,7 @@ number of files (`file`) | 2
 number of texts (`text`) | 4,063 
 number of documents (`dokument`) | 87 
 number of paragraphs (`segment.paragraph`) | 115,542 
-number of sentences (`segment.sentence`) | 218,322 
+number of sentences (`segment.sentence`) | 218,328 
 number of tokens (`segment.token`) | 2,897,740 
 
 Feature | Number | Mean | Standard deviation
@@ -17,7 +17,7 @@ file length, in characters (`file`) | 17,940,923 | 8,970,462 | 254,556
 text length, in characters (`text`) | 17,928,556 | 4,413 | 31,685
 document length, in characters (`dokument`) | 17,940,832 | 206,216 | 148,654
 paragraph length, in characters (`segment.paragraph`) | 17,309,621 | 150 | 240
-sentence length, in characters (`segment.sentence`) | 17,205,014 | 78.8 | 74.3
+sentence length, in characters (`segment.sentence`) | 17,205,008 | 78.8 | 74.3
 sentence length, in words (`segment.sentence`) | 2,558,482 | 11.7 | 11.0
 token length, in characters (`segment.token`) | 14,864,325 | 5.13 | 3.99
 READABILITY | Mean | Standard deviation
@@ -29,20 +29,20 @@ NK value (`text:readability.nk`) | 2.20 | 1.72
 ## Tokenization and Word Segmentation
 - This corpus is built from 4,063 texts, over 87 documents, in 2 files.
 - This corpus contains 115,542 paragraphs in 87 documents.
-- This corpus contains 218,322 sentences and 2,897,740 tokens.
+- This corpus contains 218,328 sentences and 2,897,740 tokens.
 
 ## Top 10 base forms
 
-1. utbildningsutskott
-2. utbildningsutskottet
-3. s
-4. betänkande
-5. utgiftsområde
-6. utbildning
-7. och
-8. universitetsforskning
-9. sammanfattning
-10. U
+1. att
+2. och
+3. en
+4. i
+5. den
+6. för
+7. av
+8. till
+9. vara
+10. om
 
 ## POS Tags
 
@@ -54,22 +54,22 @@ The following POS tags is present in this corpus:
 
 Part-Of-Speech | Frequency | Percent (%)
 --- | ---: | ---:
-Noun (`NN`) | 737,173 | 25%
-Verb (`VB`) | 380,234 | 13%
+Noun (`NN`) | 737,172 | 25%
+Verb (`VB`) | 380,235 | 13%
 Preposition (`PP`) | 358,838 | 12%
 Cardinal Number (`RG`) | 180,310 | 6%
-Adjective (`JJ`) | 132,569 | 5%
-Major Delimiter (`MAD`) | 131,796 | 5%
+Adjective (`JJ`) | 132,568 | 5%
+Major Delimiter (`MAD`) | 131,798 | 5%
 Adverb (`AB`) | 121,340 | 4%
 Conjunction (`KN`) | 118,142 | 4%
-Proper Noun (`PM`) | 105,539 | 4%
-Minor Delimiter (`MID`) | 101,627 | 4%
+Proper Noun (`PM`) | 105,540 | 4%
+Minor Delimiter (`MID`) | 101,620 | 4%
 Determiner (`DT`) | 101,322 | 3%
 Pronoun (`PN`) | 98,319 | 3%
-Pairwise Delimiter (`PAD`) | 94,001 | 3%
-Subjunction (`SN`) | 53,616 | 2%
+Pairwise Delimiter (`PAD`) | 94,006 | 3%
+Subjunction (`SN`) | 53,615 | 2%
 Participle (`PC`) | 47,155 | 2%
-Infinitive Marker (`IE`) | 45,309 | 2%
+Infinitive Marker (`IE`) | 45,310 | 2%
 Interrogative/Relative Pronoun (`HP`) | 44,546 | 2%
 Particle (`PL`) | 15,479 | < 1%
 Interrogative/Relative Adverb (`HA`) | 13,193 | < 1%
@@ -85,7 +85,7 @@ Interrogative/Relative Possessive (`HS`) | 186 | < 1%
 ### POS Tag: **Adjective**
 <details>
 <summary>
-There are 132,569 (5%) <em>adjective</em> (<code>JJ</code>) tokens. Out of 25 observed tags, the rank of <em>adjective</em> is: 5 in number of tokens.
+There are 132,568 (5%) <em>adjective</em> (<code>JJ</code>) tokens. Out of 25 observed tags, the rank of <em>adjective</em> is: 5 in number of tokens.
 
 </summary>
 
@@ -104,60 +104,60 @@ The 5 most frequent <code>Adjective</code> tokens: <code>andra</code>, <code>oli
 `Adjective` tokens may have the following values of `Abbreviation`:
 
 - <code>AN</code> (19; < 1%)
-- <code>&lt;missing&gt;</code> (132,550; 100%)
+- <code>&lt;missing&gt;</code> (132,549; 100%)
 
 ##### Adjective and Case
 
-132,550 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Case`.
+132,549 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Case`.
 
 `Adjective` tokens may have the following values of `Case`:
 
-- <code>NOM</code> (132,195; 100%)
+- <code>NOM</code> (132,194; 100%)
 - <code>GEN</code> (355; < 1%)
 - <code>&lt;missing&gt;</code> (19; < 1%)
 
 ##### Adjective and Definiteness
 
-132,550 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Definiteness`.
+132,549 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Definiteness`.
 
 `Adjective` tokens may have the following values of `Definiteness`:
 
-- <code>IND/DEF</code> (58,690; 44%)
+- <code>IND/DEF</code> (58,689; 44%)
 - <code>IND</code> (54,389; 41%)
 - <code>DEF</code> (19,471; 15%)
 - <code>&lt;missing&gt;</code> (19; < 1%)
 
 ##### Adjective and Degree
 
-132,550 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Degree`.
+132,549 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Degree`.
 
 `Adjective` tokens may have the following values of `Degree`:
 
-- <code>POS</code> (118,939; 90%)
+- <code>POS</code> (118,938; 90%)
 - <code>KOM</code> (10,871; 8%)
 - <code>SUV</code> (2,740; 2%)
 - <code>&lt;missing&gt;</code> (19; < 1%)
 
 ##### Adjective and Gender
 
-132,550 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Gender`.
+132,549 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Gender`.
 
 `Adjective` tokens may have the following values of `Gender`:
 
-- <code>UTR/NEU</code> (82,270; 62%)
-- <code>UTR</code> (32,017; 24%)
-- <code>NEU</code> (17,899; 14%)
+- <code>UTR/NEU</code> (82,269; 62%)
+- <code>UTR</code> (32,016; 24%)
+- <code>NEU</code> (17,900; 14%)
 - <code>MAS</code> (364; < 1%)
 - <code>&lt;missing&gt;</code> (19; < 1%)
 
 ##### Adjective and Number
 
-132,550 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Number`.
+132,549 `Adjective` tokens (100% of all `Adjective` tokens) have a non-empty value of `Number`.
 
 `Adjective` tokens may have the following values of `Number`:
 
 - <code>SIN</code> (66,972; 51%)
-- <code>PLU</code> (48,877; 37%)
+- <code>PLU</code> (48,876; 37%)
 - <code>SIN/PLU</code> (16,701; 13%)
 - <code>&lt;missing&gt;</code> (19; < 1%)
 
@@ -189,14 +189,14 @@ The 5 most frequent <code>Adverb</code> tokens: <code>m.fl.</code>, <code>inte</
 
 ##### Adverb and Degree
 
-28,331 `Adverb` tokens (23% of all `Adverb` tokens) have a non-empty value of `Degree`.
+28,330 `Adverb` tokens (23% of all `Adverb` tokens) have a non-empty value of `Degree`.
 
 `Adverb` tokens may have the following values of `Degree`:
 
-- <code>POS</code> (15,456; 13%)
+- <code>POS</code> (15,455; 13%)
 - <code>KOM</code> (8,986; 7%)
 - <code>SUV</code> (3,889; 3%)
-- <code>&lt;missing&gt;</code> (93,009; 77%)
+- <code>&lt;missing&gt;</code> (93,010; 77%)
 
 </details>
 
@@ -352,7 +352,7 @@ UO not present among features
 ### POS Tag: **Infinitive Marker**
 <details>
 <summary>
-There are 45,309 (2%) <em>infinitive marker</em> (<code>IE</code>) tokens. Out of 25 observed tags, the rank of <em>infinitive marker</em> is: 16 in number of tokens.
+There are 45,310 (2%) <em>infinitive marker</em> (<code>IE</code>) tokens. Out of 25 observed tags, the rank of <em>infinitive marker</em> is: 16 in number of tokens.
 
 </summary>
 
@@ -526,7 +526,7 @@ The 5 most frequent <code>Interrogative/Relative Pronoun</code> tokens: <code>so
 ### POS Tag: **Major Delimiter**
 <details>
 <summary>
-There are 131,796 (5%) <em>major delimiter</em> (<code>MAD</code>) tokens. Out of 25 observed tags, the rank of <em>major delimiter</em> is: 6 in number of tokens.
+There are 131,798 (5%) <em>major delimiter</em> (<code>MAD</code>) tokens. Out of 25 observed tags, the rank of <em>major delimiter</em> is: 6 in number of tokens.
 
 </summary>
 
@@ -542,7 +542,7 @@ MAD not present among features
 ### POS Tag: **Minor Delimiter**
 <details>
 <summary>
-There are 101,627 (4%) <em>minor delimiter</em> (<code>MID</code>) tokens. Out of 25 observed tags, the rank of <em>minor delimiter</em> is: 10 in number of tokens.
+There are 101,620 (4%) <em>minor delimiter</em> (<code>MID</code>) tokens. Out of 25 observed tags, the rank of <em>minor delimiter</em> is: 10 in number of tokens.
 
 </summary>
 
@@ -558,7 +558,7 @@ MID not present among features
 ### POS Tag: **Noun**
 <details>
 <summary>
-There are 737,173 (25%) <em>noun</em> (<code>NN</code>) tokens. Out of 25 observed tags, the rank of <em>noun</em> is: 1 in number of tokens.
+There are 737,172 (25%) <em>noun</em> (<code>NN</code>) tokens. Out of 25 observed tags, the rank of <em>noun</em> is: 1 in number of tokens.
 
 </summary>
 
@@ -577,46 +577,46 @@ The 5 most frequent <code>Noun</code> tokens: <code>regeringen</code>, <code>yrk
 `Noun` tokens may have the following values of `Abbreviation`:
 
 - <code>AN</code> (36,022; 5%)
-- <code>&lt;missing&gt;</code> (701,151; 95%)
+- <code>&lt;missing&gt;</code> (701,150; 95%)
 
 ##### Noun and Case
 
-700,746 `Noun` tokens (95% of all `Noun` tokens) have a non-empty value of `Case`.
+700,745 `Noun` tokens (95% of all `Noun` tokens) have a non-empty value of `Case`.
 
 `Noun` tokens may have the following values of `Case`:
 
-- <code>NOM</code> (662,425; 90%)
+- <code>NOM</code> (662,424; 90%)
 - <code>GEN</code> (33,476; 5%)
 - <code>SMS</code> (4,845; < 1%)
 - <code>&lt;missing&gt;</code> (36,427; 5%)
 
 ##### Noun and Definiteness
 
-695,901 `Noun` tokens (94% of all `Noun` tokens) have a non-empty value of `Definiteness`.
+695,900 `Noun` tokens (94% of all `Noun` tokens) have a non-empty value of `Definiteness`.
 
 `Noun` tokens may have the following values of `Definiteness`:
 
 - <code>IND</code> (448,865; 61%)
-- <code>DEF</code> (247,036; 34%)
+- <code>DEF</code> (247,035; 34%)
 - <code>&lt;missing&gt;</code> (41,272; 6%)
 
 ##### Noun and Gender
 
-700,945 `Noun` tokens (95% of all `Noun` tokens) have a non-empty value of `Gender`.
+700,944 `Noun` tokens (95% of all `Noun` tokens) have a non-empty value of `Gender`.
 
 `Noun` tokens may have the following values of `Gender`:
 
-- <code>UTR</code> (464,524; 63%)
-- <code>NEU</code> (236,421; 32%)
+- <code>UTR</code> (464,522; 63%)
+- <code>NEU</code> (236,422; 32%)
 - <code>&lt;missing&gt;</code> (36,228; 5%)
 
 ##### Noun and Number
 
-695,901 `Noun` tokens (94% of all `Noun` tokens) have a non-empty value of `Number`.
+695,900 `Noun` tokens (94% of all `Noun` tokens) have a non-empty value of `Number`.
 
 `Noun` tokens may have the following values of `Number`:
 
-- <code>SIN</code> (504,979; 69%)
+- <code>SIN</code> (504,978; 69%)
 - <code>PLU</code> (190,922; 26%)
 - <code>&lt;missing&gt;</code> (41,272; 6%)
 
@@ -678,7 +678,7 @@ The 5 most frequent <code>Ordinal Number</code> tokens: <code>första</code>, <c
 ### POS Tag: **Pairwise Delimiter**
 <details>
 <summary>
-There are 94,001 (3%) <em>pairwise delimiter</em> (<code>PAD</code>) tokens. Out of 25 observed tags, the rank of <em>pairwise delimiter</em> is: 13 in number of tokens.
+There are 94,006 (3%) <em>pairwise delimiter</em> (<code>PAD</code>) tokens. Out of 25 observed tags, the rank of <em>pairwise delimiter</em> is: 13 in number of tokens.
 
 </summary>
 
@@ -734,8 +734,8 @@ The 5 most frequent <code>Participle</code> tokens: <code>följande</code>, <cod
 `Participle` tokens may have the following values of `Gender`:
 
 - <code>UTR/NEU</code> (31,727; 67%)
-- <code>UTR</code> (9,692; 21%)
-- <code>NEU</code> (5,677; 12%)
+- <code>UTR</code> (9,693; 21%)
+- <code>NEU</code> (5,676; 12%)
 - <code>MAS</code> (59; < 1%)
 - <code>&lt;missing&gt;</code> (0; 0%)
 
@@ -918,7 +918,7 @@ The 5 most frequent <code>Pronoun</code> tokens: <code>det</code>, <code>sig</co
 ### POS Tag: **Proper Noun**
 <details>
 <summary>
-There are 105,539 (4%) <em>proper noun</em> (<code>PM</code>) tokens. Out of 25 observed tags, the rank of <em>proper noun</em> is: 9 in number of tokens.
+There are 105,540 (4%) <em>proper noun</em> (<code>PM</code>) tokens. Out of 25 observed tags, the rank of <em>proper noun</em> is: 9 in number of tokens.
 
 </summary>
 
@@ -932,11 +932,11 @@ The 5 most frequent <code>Proper Noun</code> tokens: <code>SD</code>, <code>KD</
 
 ##### Proper Noun and Case
 
-105,539 `Proper Noun` tokens (100% of all `Proper Noun` tokens) have a non-empty value of `Case`.
+105,540 `Proper Noun` tokens (100% of all `Proper Noun` tokens) have a non-empty value of `Case`.
 
 `Proper Noun` tokens may have the following values of `Case`:
 
-- <code>NOM</code> (102,272; 97%)
+- <code>NOM</code> (102,273; 97%)
 - <code>GEN</code> (3,257; 3%)
 - <code>SMS</code> (10; < 1%)
 - <code>&lt;missing&gt;</code> (0; 0%)
@@ -946,7 +946,7 @@ The 5 most frequent <code>Proper Noun</code> tokens: <code>SD</code>, <code>KD</
 ### POS Tag: **Subjunction**
 <details>
 <summary>
-There are 53,616 (2%) <em>subjunction</em> (<code>SN</code>) tokens. Out of 25 observed tags, the rank of <em>subjunction</em> is: 14 in number of tokens.
+There are 53,615 (2%) <em>subjunction</em> (<code>SN</code>) tokens. Out of 25 observed tags, the rank of <em>subjunction</em> is: 14 in number of tokens.
 
 </summary>
 
@@ -964,7 +964,7 @@ SN not present among features
 ### POS Tag: **Verb**
 <details>
 <summary>
-There are 380,234 (13%) <em>verb</em> (<code>VB</code>) tokens. Out of 25 observed tags, the rank of <em>verb</em> is: 2 in number of tokens.
+There are 380,235 (13%) <em>verb</em> (<code>VB</code>) tokens. Out of 25 observed tags, the rank of <em>verb</em> is: 2 in number of tokens.
 
 </summary>
 
@@ -983,7 +983,7 @@ The 5 most frequent <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 `Verb` tokens may have the following values of `Abbreviation`:
 
 - <code>AN</code> (29; < 1%)
-- <code>&lt;missing&gt;</code> (380,205; 100%)
+- <code>&lt;missing&gt;</code> (380,206; 100%)
 
 ##### Verb and Mood
 
@@ -992,16 +992,16 @@ The 5 most frequent <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 `Verb` tokens may have the following values of `Mood`:
 
 - <code>KON</code> (162; < 1%)
-- <code>&lt;missing&gt;</code> (380,072; 100%)
+- <code>&lt;missing&gt;</code> (380,073; 100%)
 
 ##### Verb and Tense
 
-380,205 `Verb` tokens (100% of all `Verb` tokens) have a non-empty value of `Tense`.
+380,206 `Verb` tokens (100% of all `Verb` tokens) have a non-empty value of `Tense`.
 
 `Verb` tokens may have the following values of `Tense`:
 
 - <code>PRS</code> (220,532; 58%)
-- <code>INF</code> (115,040; 30%)
+- <code>INF</code> (115,041; 30%)
 - <code>PRT</code> (22,687; 6%)
 - <code>SUP</code> (20,199; 5%)
 - <code>IMP</code> (1,747; < 1%)
@@ -1009,11 +1009,11 @@ The 5 most frequent <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 
 ##### Verb and Voice
 
-380,205 `Verb` tokens (100% of all `Verb` tokens) have a non-empty value of `Voice`.
+380,206 `Verb` tokens (100% of all `Verb` tokens) have a non-empty value of `Voice`.
 
 `Verb` tokens may have the following values of `Voice`:
 
-- <code>AKT</code> (315,796; 83%)
+- <code>AKT</code> (315,797; 83%)
 - <code>SFO</code> (64,409; 17%)
 - <code>&lt;missing&gt;</code> (29; < 1%)
 
@@ -1089,7 +1089,7 @@ This corpus contains the following features:
 
 </summary>
 
-1,169,195 tokens (20%) have a non-empty value of <code>Case</code>.
+1,169,194 tokens (20%) have a non-empty value of <code>Case</code>.
  The feature is used with 6 part-of-speech tags:
 <table>
 <thead>
@@ -1102,7 +1102,7 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">700,746</td>
+<td align="right">700,745</td>
 <td align="right">12%</td>
 </tr>
 <tr>
@@ -1112,12 +1112,12 @@ This corpus contains the following features:
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132,550</td>
+<td align="right">132,549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
 <td><code>PM</code></td>
-<td align="right">105,539</td>
+<td align="right">105,540</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1131,7 +1131,7 @@ This corpus contains the following features:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1,169,195</td>
+<td align="right">1,169,194</td>
 <td align="right">20%</td>
 </tbody>
 </table>
@@ -1146,7 +1146,7 @@ This corpus contains the following features:
 
 </summary>
 
-1,090,942 tokens (18%) have a non-empty value of <code>Definiteness</code>.
+1,090,940 tokens (18%) have a non-empty value of <code>Definiteness</code>.
  The feature is used with 11 part-of-speech tags:
 <table>
 <thead>
@@ -1159,12 +1159,12 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">695,901</td>
+<td align="right">695,900</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132,550</td>
+<td align="right">132,549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1213,12 +1213,12 @@ This corpus contains the following features:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1,090,942</td>
+<td align="right">1,090,940</td>
 <td align="right">18%</td>
 </tbody>
 </table>
 
- 90,355 tokens (8%) have multiple values of `Definiteness`.
+ 90,354 tokens (8%) have multiple values of `Definiteness`.
 
 </details>
 
@@ -1230,7 +1230,7 @@ This corpus contains the following features:
 
 </summary>
 
-160,881 tokens (3%) have a non-empty value of <code>Degree</code>.
+160,879 tokens (3%) have a non-empty value of <code>Degree</code>.
  The feature is used with 2 part-of-speech tags:
 <table>
 <thead>
@@ -1243,16 +1243,16 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132,550</td>
+<td align="right">132,549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
 <td><code>AB</code></td>
-<td align="right">28,331</td>
+<td align="right">28,330</td>
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">160,881</td>
+<td align="right">160,879</td>
 <td align="right">3%</td>
 </tbody>
 </table>
@@ -1296,7 +1296,7 @@ This corpus contains the following features:
 
 </summary>
 
-1,095,800 tokens (19%) have a non-empty value of <code>Gender</code>.
+1,095,798 tokens (19%) have a non-empty value of <code>Gender</code>.
  The feature is used with 10 part-of-speech tags:
 <table>
 <thead>
@@ -1309,12 +1309,12 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">700,945</td>
+<td align="right">700,944</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132,550</td>
+<td align="right">132,549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1358,12 +1358,12 @@ This corpus contains the following features:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1,095,800</td>
+<td align="right">1,095,798</td>
 <td align="right">19%</td>
 </tbody>
 </table>
 
- 157,211 tokens (14%) have multiple values of `Gender`.
+ 157,210 tokens (14%) have multiple values of `Gender`.
 
 </details>
 
@@ -1404,7 +1404,7 @@ This corpus contains the following features:
 
 </summary>
 
-1,090,756 tokens (18%) have a non-empty value of <code>Number</code>.
+1,090,754 tokens (18%) have a non-empty value of <code>Number</code>.
  The feature is used with 10 part-of-speech tags:
 <table>
 <thead>
@@ -1417,12 +1417,12 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">695,901</td>
+<td align="right">695,900</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132,550</td>
+<td align="right">132,549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1466,7 +1466,7 @@ This corpus contains the following features:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1,090,756</td>
+<td align="right">1,090,754</td>
 <td align="right">18%</td>
 </tbody>
 </table>
@@ -1543,7 +1543,7 @@ This corpus contains the following features:
 
 </summary>
 
-380,205 tokens (6%) have a non-empty value of <code>Tense</code>.
+380,206 tokens (6%) have a non-empty value of <code>Tense</code>.
  The feature is used with 1 part-of-speech tags:
 <table>
 <thead>
@@ -1556,7 +1556,7 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>VB</code></td>
-<td align="right">380,205</td>
+<td align="right">380,206</td>
 <td align="right">6%</td>
 </tr>
 </tbody>
@@ -1572,7 +1572,7 @@ This corpus contains the following features:
 
 </summary>
 
-380,205 tokens (6%) have a non-empty value of <code>Voice</code>.
+380,206 tokens (6%) have a non-empty value of <code>Voice</code>.
  The feature is used with 1 part-of-speech tags:
 <table>
 <thead>
@@ -1585,7 +1585,7 @@ This corpus contains the following features:
 <tbody>
 <tr>
 <td><code>VB</code></td>
-<td align="right">380,205</td>
+<td align="right">380,206</td>
 <td align="right">6%</td>
 </tr>
 </tbody>
@@ -1603,10 +1603,10 @@ This corpus contains the following features:
 
 MSD | Frequency | Percent
 --- | ---: | ---:
-AB | 70,514 | 2.43%
+AB | 70,515 | 2.43%
 AB.AN | 22,495 | 0.78%
 AB.KOM | 8,986 | 0.31%
-AB.POS | 15,456 | 0.53%
+AB.POS | 15,455 | 0.53%
 AB.SUV | 3,889 | 0.13%
 DT.MAS.SIN.DEF | 1 | < 0.01%
 DT.NEU.SIN.DEF | 9,600 | 0.33%
@@ -1630,22 +1630,22 @@ HP.NEU.SIN.IND | 3,996 | 0.14%
 HP.UTR+NEU.PLU.IND | 205 | < 0.01%
 HP.UTR.SIN.IND | 263 | < 0.01%
 HS.DEF | 186 | < 0.01%
-IE | 45,309 | 1.56%
+IE | 45,310 | 1.56%
 IN | 843 | 0.03%
 JJ.AN | 19 | < 0.01%
 JJ.KOM.UTR+NEU.SIN+PLU.IND+DEF.NOM | 10,871 | 0.38%
 JJ.POS.MAS.SIN.DEF.GEN | 95 | < 0.01%
 JJ.POS.MAS.SIN.DEF.NOM | 268 | < 0.01%
 JJ.POS.NEU.SIN.IND+DEF.NOM | 375 | 0.01%
-JJ.POS.NEU.SIN.IND.NOM | 17,524 | 0.60%
+JJ.POS.NEU.SIN.IND.NOM | 17,525 | 0.60%
 JJ.POS.UTR+NEU.PLU.IND+DEF.GEN | 231 | < 0.01%
-JJ.POS.UTR+NEU.PLU.IND+DEF.NOM | 43,477 | 1.50%
+JJ.POS.UTR+NEU.PLU.IND+DEF.NOM | 43,476 | 1.50%
 JJ.POS.UTR+NEU.PLU.IND.NOM | 4,954 | 0.17%
 JJ.POS.UTR+NEU.SIN+PLU.IND+DEF.NOM | 3,306 | 0.11%
 JJ.POS.UTR+NEU.SIN.DEF.GEN | 29 | < 0.01%
 JJ.POS.UTR+NEU.SIN.DEF.NOM | 16,663 | 0.58%
 JJ.POS.UTR.SIN.IND+DEF.NOM | 430 | 0.01%
-JJ.POS.UTR.SIN.IND.NOM | 31,587 | 1.09%
+JJ.POS.UTR.SIN.IND.NOM | 31,586 | 1.09%
 JJ.SUV.MAS.SIN.DEF.NOM | 1 | < 0.01%
 JJ.SUV.UTR+NEU.PLU.DEF.NOM | 187 | < 0.01%
 JJ.SUV.UTR+NEU.PLU.IND.NOM | 28 | < 0.01%
@@ -1653,40 +1653,40 @@ JJ.SUV.UTR+NEU.SIN+PLU.DEF.NOM | 2,228 | 0.08%
 JJ.SUV.UTR+NEU.SIN+PLU.IND.NOM | 296 | 0.01%
 KN | 118,118 | 4.08%
 KN.AN | 24 | < 0.01%
-MAD | 131,796 | 4.55%
-MID | 101,627 | 3.51%
+MAD | 131,798 | 4.55%
+MID | 101,620 | 3.51%
 NN.-.-.-.- | 206 | < 0.01%
 NN.AN | 36,022 | 1.24%
 NN.NEU.PLU.DEF.GEN | 864 | 0.03%
 NN.NEU.PLU.DEF.NOM | 12,373 | 0.43%
 NN.NEU.PLU.IND.GEN | 1,054 | 0.04%
-NN.NEU.PLU.IND.NOM | 42,857 | 1.48%
+NN.NEU.PLU.IND.NOM | 42,858 | 1.48%
 NN.NEU.SIN.DEF.GEN | 7,186 | 0.25%
-NN.NEU.SIN.DEF.NOM | 59,079 | 2.04%
+NN.NEU.SIN.DEF.NOM | 59,078 | 2.04%
 NN.NEU.SIN.IND.GEN | 703 | 0.02%
-NN.NEU.SIN.IND.NOM | 112,305 | 3.88%
+NN.NEU.SIN.IND.NOM | 112,306 | 3.88%
 NN.UTR.-.-.- | 199 | < 0.01%
 NN.UTR.-.-.SMS | 4,845 | 0.17%
 NN.UTR.PLU.DEF.GEN | 3,429 | 0.12%
 NN.UTR.PLU.DEF.NOM | 25,974 | 0.90%
 NN.UTR.PLU.IND.GEN | 3,129 | 0.11%
-NN.UTR.PLU.IND.NOM | 101,242 | 3.49%
+NN.UTR.PLU.IND.NOM | 101,241 | 3.49%
 NN.UTR.SIN.DEF.GEN | 14,777 | 0.51%
 NN.UTR.SIN.DEF.NOM | 123,354 | 4.26%
 NN.UTR.SIN.IND.GEN | 2,334 | 0.08%
-NN.UTR.SIN.IND.NOM | 185,241 | 6.39%
-PAD | 94,001 | 3.24%
+NN.UTR.SIN.IND.NOM | 185,240 | 6.39%
+PAD | 94,006 | 3.24%
 PC.PRF.MAS.SIN.DEF.GEN | 17 | < 0.01%
 PC.PRF.MAS.SIN.DEF.NOM | 42 | < 0.01%
-PC.PRF.NEU.SIN.IND.NOM | 5,677 | 0.20%
+PC.PRF.NEU.SIN.IND.NOM | 5,676 | 0.20%
 PC.PRF.UTR+NEU.PLU.IND+DEF.GEN | 12 | < 0.01%
 PC.PRF.UTR+NEU.PLU.IND+DEF.NOM | 13,552 | 0.47%
 PC.PRF.UTR+NEU.SIN.DEF.NOM | 2,721 | 0.09%
-PC.PRF.UTR.SIN.IND.NOM | 9,692 | 0.33%
+PC.PRF.UTR.SIN.IND.NOM | 9,693 | 0.33%
 PC.PRS.UTR+NEU.SIN+PLU.IND+DEF.NOM | 15,442 | 0.53%
 PL | 15,479 | 0.53%
 PM.GEN | 3,257 | 0.11%
-PM.NOM | 102,272 | 3.53%
+PM.NOM | 102,273 | 3.53%
 PM.SMS | 10 | < 0.01%
 PN.MAS.SIN.DEF.SUB+OBJ | 31 | < 0.01%
 PN.NEU.SIN.DEF.SUB+OBJ | 45,255 | 1.56%
@@ -1714,11 +1714,11 @@ RG.SMS | 11 | < 0.01%
 RG.UTR.SIN.IND.NOM | 1 | < 0.01%
 RO.MAS.SIN.IND+DEF.NOM | 5 | < 0.01%
 RO.NOM | 2,890 | 0.10%
-SN | 53,616 | 1.85%
+SN | 53,615 | 1.85%
 UO | 2,269 | 0.08%
 VB.AN | 29 | < 0.01%
 VB.IMP.AKT | 1,747 | 0.06%
-VB.INF.AKT | 95,213 | 3.29%
+VB.INF.AKT | 95,214 | 3.29%
 VB.INF.SFO | 19,827 | 0.68%
 VB.KON.PRS.AKT | 44 | < 0.01%
 VB.KON.PRT.AKT | 118 | < 0.01%

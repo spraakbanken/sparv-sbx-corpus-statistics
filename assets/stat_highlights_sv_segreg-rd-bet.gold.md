@@ -8,7 +8,7 @@ antal filer (`file`) | 2
 antal texter (`text`) | 4 063 
 antal dokument (`dokument`) | 87 
 antal stycken (`segment.paragraph`) | 115 542 
-antal meningar (`segment.sentence`) | 218 322 
+antal meningar (`segment.sentence`) | 218 328 
 antal tokens (`segment.token`) | 2 897 740 
 
 Egenskap | Värde | Medelvärde | Standardavvikelse
@@ -17,7 +17,7 @@ fillängd, i tecken (`file`) | 17 940 923 | 8 970 462 | 254 556
 textlängd, i tecken (`text`) | 17 928 556 | 4 413 | 31 685
 dokumentlängd, i tecken (`dokument`) | 17 940 832 | 206 216 | 148 654
 styckeslängd, i tecken (`segment.paragraph`) | 17 309 621 | 150 | 240
-meningslängd, i tecken (`segment.sentence`) | 17 205 014 | 78,8 | 74,3
+meningslängd, i tecken (`segment.sentence`) | 17 205 008 | 78,8 | 74,3
 meningslängd, i ord (`segment.sentence`) | 2 558 482 | 11,7 | 11,0
 tokenlängd, i tecken (`segment.token`) | 14 864 325 | 5,13 | 3,99
 LÄSBARHET | Medelvärde | Standardavvikelse
@@ -29,20 +29,20 @@ NK värde (`text:readability.nk`) | 2,20 | 1,72
 ## Tokenisering och segmentering
 - Denna korpus är skapad från 4 063 texter, i 87 dokument, som finns i 2 filer.
 - Denna korpus innehåller 115 542 stycken i 87 dokument.
-- Denna korpus innehåller 218 322 meningar och 2 897 740 tokens.
+- Denna korpus innehåller 218 328 meningar och 2 897 740 tokens.
 
 ## Topp-10 grundformer
 
-1. utbildningsutskott
-2. utbildningsutskottet
-3. s
-4. betänkande
-5. utgiftsområde
-6. utbildning
-7. och
-8. universitetsforskning
-9. sammanfattning
-10. U
+1. att
+2. och
+3. en
+4. i
+5. den
+6. för
+7. av
+8. till
+9. vara
+10. om
 
 ## Ordklasser
 
@@ -54,22 +54,22 @@ Följande ordklasser förekommer i korpusen:
 
 Ordklass | Antal | Andel (%)
 --- | ---: | ---:
-Substantiv (`NN`) | 737 173 | 25%
-Verb (`VB`) | 380 234 | 13%
+Substantiv (`NN`) | 737 172 | 25%
+Verb (`VB`) | 380 235 | 13%
 Preposition (`PP`) | 358 838 | 12%
 Räkneord: grundtal (`RG`) | 180 310 | 6%
-Adjektiv (`JJ`) | 132 569 | 5%
-Meningsskiljande interpunktion (`MAD`) | 131 796 | 5%
+Adjektiv (`JJ`) | 132 568 | 5%
+Meningsskiljande interpunktion (`MAD`) | 131 798 | 5%
 Adverb (`AB`) | 121 340 | 4%
 Konjunktion (`KN`) | 118 142 | 4%
-Egennamn (`PM`) | 105 539 | 4%
-Interpunktion (`MID`) | 101 627 | 4%
+Egennamn (`PM`) | 105 540 | 4%
+Interpunktion (`MID`) | 101 620 | 4%
 Determinerare, bestämningsord (`DT`) | 101 322 | 3%
 Pronomen (`PN`) | 98 319 | 3%
-Interpunktion (`PAD`) | 94 001 | 3%
-Subjunktion (`SN`) | 53 616 | 2%
+Interpunktion (`PAD`) | 94 006 | 3%
+Subjunktion (`SN`) | 53 615 | 2%
 Particip (`PC`) | 47 155 | 2%
-Infinitivmärke (`IE`) | 45 309 | 2%
+Infinitivmärke (`IE`) | 45 310 | 2%
 Frågande/relativt pronomen (`HP`) | 44 546 | 2%
 Partikel (`PL`) | 15 479 | < 1%
 Frågande/relativt adverb (`HA`) | 13 193 | < 1%
@@ -85,7 +85,7 @@ Frågande/relativt possessivuttryck (`HS`) | 186 | < 1%
 ### Ordklass: **Adjektiv**
 <details>
 <summary>
-Det finns 132 569 (5%) <em>adjektiv</em> (<code>JJ</code>) tokens. Av 25 observerade ordklasser, så är <em>adjektiv</em>:s rank: 5 i antalet tokens.
+Det finns 132 568 (5%) <em>adjektiv</em> (<code>JJ</code>) tokens. Av 25 observerade ordklasser, så är <em>adjektiv</em>:s rank: 5 i antalet tokens.
 
 </summary>
 
@@ -99,11 +99,11 @@ De 5 mest frekventa <code>Adjektiv</code> tokens: <code>andra</code>, <code>olik
 
 ##### Adjektiv och Bestämdhet
 
-132 550 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Bestämdhet</code>.
+132 549 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Bestämdhet</code>.
 
 <code>Adjektiv</code> tokens har följande värden av <code>Bestämdhet</code>:
 
-- <code>IND/DEF</code> (58 690; 44%)
+- <code>IND/DEF</code> (58 689; 44%)
 - <code>IND</code> (54 389; 41%)
 - <code>DEF</code> (19 471; 15%)
 - <code>&lt;saknas&gt;</code> (19; < 1%)
@@ -115,49 +115,49 @@ De 5 mest frekventa <code>Adjektiv</code> tokens: <code>andra</code>, <code>olik
 <code>Adjektiv</code> tokens har följande värden av <code>Förkortning</code>:
 
 - <code>AN</code> (19; < 1%)
-- <code>&lt;saknas&gt;</code> (132 550; 100%)
+- <code>&lt;saknas&gt;</code> (132 549; 100%)
 
 ##### Adjektiv och Genus
 
-132 550 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Genus</code>.
+132 549 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Genus</code>.
 
 <code>Adjektiv</code> tokens har följande värden av <code>Genus</code>:
 
-- <code>UTR/NEU</code> (82 270; 62%)
-- <code>UTR</code> (32 017; 24%)
-- <code>NEU</code> (17 899; 14%)
+- <code>UTR/NEU</code> (82 269; 62%)
+- <code>UTR</code> (32 016; 24%)
+- <code>NEU</code> (17 900; 14%)
 - <code>MAS</code> (364; < 1%)
 - <code>&lt;saknas&gt;</code> (19; < 1%)
 
 ##### Adjektiv och Kasus
 
-132 550 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Kasus</code>.
+132 549 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Kasus</code>.
 
 <code>Adjektiv</code> tokens har följande värden av <code>Kasus</code>:
 
-- <code>NOM</code> (132 195; 100%)
+- <code>NOM</code> (132 194; 100%)
 - <code>GEN</code> (355; < 1%)
 - <code>&lt;saknas&gt;</code> (19; < 1%)
 
 ##### Adjektiv och Komparation
 
-132 550 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Komparation</code>.
+132 549 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Komparation</code>.
 
 <code>Adjektiv</code> tokens har följande värden av <code>Komparation</code>:
 
-- <code>POS</code> (118 939; 90%)
+- <code>POS</code> (118 938; 90%)
 - <code>KOM</code> (10 871; 8%)
 - <code>SUV</code> (2 740; 2%)
 - <code>&lt;saknas&gt;</code> (19; < 1%)
 
 ##### Adjektiv och Numerus
 
-132 550 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Numerus</code>.
+132 549 <code>Adjektiv</code> tokens (100% av alla <code>Adjektiv</code> tokens) har <code>Numerus</code>.
 
 <code>Adjektiv</code> tokens har följande värden av <code>Numerus</code>:
 
 - <code>SIN</code> (66 972; 51%)
-- <code>PLU</code> (48 877; 37%)
+- <code>PLU</code> (48 876; 37%)
 - <code>SIN/PLU</code> (16 701; 13%)
 - <code>&lt;saknas&gt;</code> (19; < 1%)
 
@@ -189,14 +189,14 @@ De 5 mest frekventa <code>Adverb</code> tokens: <code>m.fl.</code>, <code>inte</
 
 ##### Adverb och Komparation
 
-28 331 <code>Adverb</code> tokens (23% av alla <code>Adverb</code> tokens) har <code>Komparation</code>.
+28 330 <code>Adverb</code> tokens (23% av alla <code>Adverb</code> tokens) har <code>Komparation</code>.
 
 <code>Adverb</code> tokens har följande värden av <code>Komparation</code>:
 
-- <code>POS</code> (15 456; 13%)
+- <code>POS</code> (15 455; 13%)
 - <code>KOM</code> (8 986; 7%)
 - <code>SUV</code> (3 889; 3%)
-- <code>&lt;saknas&gt;</code> (93 009; 77%)
+- <code>&lt;saknas&gt;</code> (93 010; 77%)
 
 </details>
 
@@ -254,7 +254,7 @@ De 5 mest frekventa <code>Determinerare, bestämningsord</code> tokens: <code>en
 ### Ordklass: **Egennamn**
 <details>
 <summary>
-Det finns 105 539 (4%) <em>egennamn</em> (<code>PM</code>) tokens. Av 25 observerade ordklasser, så är <em>egennamn</em>:s rank: 9 i antalet tokens.
+Det finns 105 540 (4%) <em>egennamn</em> (<code>PM</code>) tokens. Av 25 observerade ordklasser, så är <em>egennamn</em>:s rank: 9 i antalet tokens.
 
 </summary>
 
@@ -268,11 +268,11 @@ De 5 mest frekventa <code>Egennamn</code> tokens: <code>SD</code>, <code>KD</cod
 
 ##### Egennamn och Kasus
 
-105 539 <code>Egennamn</code> tokens (100% av alla <code>Egennamn</code> tokens) har <code>Kasus</code>.
+105 540 <code>Egennamn</code> tokens (100% av alla <code>Egennamn</code> tokens) har <code>Kasus</code>.
 
 <code>Egennamn</code> tokens har följande värden av <code>Kasus</code>:
 
-- <code>NOM</code> (102 272; 97%)
+- <code>NOM</code> (102 273; 97%)
 - <code>GEN</code> (3 257; 3%)
 - <code>SMS</code> (10; < 1%)
 - <code>&lt;saknas&gt;</code> (0; 0%)
@@ -420,7 +420,7 @@ De 5 mest frekventa <code>Frågande/relativt pronomen</code> tokens: <code>som</
 ### Ordklass: **Infinitivmärke**
 <details>
 <summary>
-Det finns 45 309 (2%) <em>infinitivmärke</em> (<code>IE</code>) tokens. Av 25 observerade ordklasser, så är <em>infinitivmärke</em>:s rank: 16 i antalet tokens.
+Det finns 45 310 (2%) <em>infinitivmärke</em> (<code>IE</code>) tokens. Av 25 observerade ordklasser, så är <em>infinitivmärke</em>:s rank: 16 i antalet tokens.
 
 </summary>
 
@@ -456,7 +456,7 @@ Hittade inga särdrag för IN
 ### Ordklass: **Interpunktion**
 <details>
 <summary>
-Det finns 101 627 (4%) <em>interpunktion</em> (<code>MID</code>) tokens. Av 25 observerade ordklasser, så är <em>interpunktion</em>:s rank: 10 i antalet tokens.
+Det finns 101 620 (4%) <em>interpunktion</em> (<code>MID</code>) tokens. Av 25 observerade ordklasser, så är <em>interpunktion</em>:s rank: 10 i antalet tokens.
 
 </summary>
 
@@ -472,7 +472,7 @@ Hittade inga särdrag för MID
 ### Ordklass: **Interpunktion**
 <details>
 <summary>
-Det finns 94 001 (3%) <em>interpunktion</em> (<code>PAD</code>) tokens. Av 25 observerade ordklasser, så är <em>interpunktion</em>:s rank: 13 i antalet tokens.
+Det finns 94 006 (3%) <em>interpunktion</em> (<code>PAD</code>) tokens. Av 25 observerade ordklasser, så är <em>interpunktion</em>:s rank: 13 i antalet tokens.
 
 </summary>
 
@@ -514,7 +514,7 @@ De 5 mest frekventa <code>Konjunktion</code> tokens: <code>och</code>, <code>ell
 ### Ordklass: **Meningsskiljande interpunktion**
 <details>
 <summary>
-Det finns 131 796 (5%) <em>meningsskiljande interpunktion</em> (<code>MAD</code>) tokens. Av 25 observerade ordklasser, så är <em>meningsskiljande interpunktion</em>:s rank: 6 i antalet tokens.
+Det finns 131 798 (5%) <em>meningsskiljande interpunktion</em> (<code>MAD</code>) tokens. Av 25 observerade ordklasser, så är <em>meningsskiljande interpunktion</em>:s rank: 6 i antalet tokens.
 
 </summary>
 
@@ -560,8 +560,8 @@ De 5 mest frekventa <code>Particip</code> tokens: <code>följande</code>, <code>
 <code>Particip</code> tokens har följande värden av <code>Genus</code>:
 
 - <code>UTR/NEU</code> (31 727; 67%)
-- <code>UTR</code> (9 692; 21%)
-- <code>NEU</code> (5 677; 12%)
+- <code>UTR</code> (9 693; 21%)
+- <code>NEU</code> (5 676; 12%)
 - <code>MAS</code> (59; < 1%)
 - <code>&lt;saknas&gt;</code> (0; 0%)
 
@@ -861,7 +861,7 @@ De 5 mest frekventa <code>Räkneord: ordningstal</code> tokens: <code>första</c
 ### Ordklass: **Subjunktion**
 <details>
 <summary>
-Det finns 53 616 (2%) <em>subjunktion</em> (<code>SN</code>) tokens. Av 25 observerade ordklasser, så är <em>subjunktion</em>:s rank: 14 i antalet tokens.
+Det finns 53 615 (2%) <em>subjunktion</em> (<code>SN</code>) tokens. Av 25 observerade ordklasser, så är <em>subjunktion</em>:s rank: 14 i antalet tokens.
 
 </summary>
 
@@ -879,7 +879,7 @@ Hittade inga särdrag för SN
 ### Ordklass: **Substantiv**
 <details>
 <summary>
-Det finns 737 173 (25%) <em>substantiv</em> (<code>NN</code>) tokens. Av 25 observerade ordklasser, så är <em>substantiv</em>:s rank: 1 i antalet tokens.
+Det finns 737 172 (25%) <em>substantiv</em> (<code>NN</code>) tokens. Av 25 observerade ordklasser, så är <em>substantiv</em>:s rank: 1 i antalet tokens.
 
 </summary>
 
@@ -893,12 +893,12 @@ De 5 mest frekventa <code>Substantiv</code> tokens: <code>regeringen</code>, <co
 
 ##### Substantiv och Bestämdhet
 
-695 901 <code>Substantiv</code> tokens (94% av alla <code>Substantiv</code> tokens) har <code>Bestämdhet</code>.
+695 900 <code>Substantiv</code> tokens (94% av alla <code>Substantiv</code> tokens) har <code>Bestämdhet</code>.
 
 <code>Substantiv</code> tokens har följande värden av <code>Bestämdhet</code>:
 
 - <code>IND</code> (448 865; 61%)
-- <code>DEF</code> (247 036; 34%)
+- <code>DEF</code> (247 035; 34%)
 - <code>&lt;saknas&gt;</code> (41 272; 6%)
 
 ##### Substantiv och Förkortning
@@ -908,36 +908,36 @@ De 5 mest frekventa <code>Substantiv</code> tokens: <code>regeringen</code>, <co
 <code>Substantiv</code> tokens har följande värden av <code>Förkortning</code>:
 
 - <code>AN</code> (36 022; 5%)
-- <code>&lt;saknas&gt;</code> (701 151; 95%)
+- <code>&lt;saknas&gt;</code> (701 150; 95%)
 
 ##### Substantiv och Genus
 
-700 945 <code>Substantiv</code> tokens (95% av alla <code>Substantiv</code> tokens) har <code>Genus</code>.
+700 944 <code>Substantiv</code> tokens (95% av alla <code>Substantiv</code> tokens) har <code>Genus</code>.
 
 <code>Substantiv</code> tokens har följande värden av <code>Genus</code>:
 
-- <code>UTR</code> (464 524; 63%)
-- <code>NEU</code> (236 421; 32%)
+- <code>UTR</code> (464 522; 63%)
+- <code>NEU</code> (236 422; 32%)
 - <code>&lt;saknas&gt;</code> (36 228; 5%)
 
 ##### Substantiv och Kasus
 
-700 746 <code>Substantiv</code> tokens (95% av alla <code>Substantiv</code> tokens) har <code>Kasus</code>.
+700 745 <code>Substantiv</code> tokens (95% av alla <code>Substantiv</code> tokens) har <code>Kasus</code>.
 
 <code>Substantiv</code> tokens har följande värden av <code>Kasus</code>:
 
-- <code>NOM</code> (662 425; 90%)
+- <code>NOM</code> (662 424; 90%)
 - <code>GEN</code> (33 476; 5%)
 - <code>SMS</code> (4 845; < 1%)
 - <code>&lt;saknas&gt;</code> (36 427; 5%)
 
 ##### Substantiv och Numerus
 
-695 901 <code>Substantiv</code> tokens (94% av alla <code>Substantiv</code> tokens) har <code>Numerus</code>.
+695 900 <code>Substantiv</code> tokens (94% av alla <code>Substantiv</code> tokens) har <code>Numerus</code>.
 
 <code>Substantiv</code> tokens har följande värden av <code>Numerus</code>:
 
-- <code>SIN</code> (504 979; 69%)
+- <code>SIN</code> (504 978; 69%)
 - <code>PLU</code> (190 922; 26%)
 - <code>&lt;saknas&gt;</code> (41 272; 6%)
 
@@ -964,7 +964,7 @@ Hittade inga särdrag för UO
 ### Ordklass: **Verb**
 <details>
 <summary>
-Det finns 380 234 (13%) <em>verb</em> (<code>VB</code>) tokens. Av 25 observerade ordklasser, så är <em>verb</em>:s rank: 2 i antalet tokens.
+Det finns 380 235 (13%) <em>verb</em> (<code>VB</code>) tokens. Av 25 observerade ordklasser, så är <em>verb</em>:s rank: 2 i antalet tokens.
 
 </summary>
 
@@ -978,11 +978,11 @@ De 5 mest frekventa <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 
 ##### Verb och Diates
 
-380 205 <code>Verb</code> tokens (100% av alla <code>Verb</code> tokens) har <code>Diates</code>.
+380 206 <code>Verb</code> tokens (100% av alla <code>Verb</code> tokens) har <code>Diates</code>.
 
 <code>Verb</code> tokens har följande värden av <code>Diates</code>:
 
-- <code>AKT</code> (315 796; 83%)
+- <code>AKT</code> (315 797; 83%)
 - <code>SFO</code> (64 409; 17%)
 - <code>&lt;saknas&gt;</code> (29; < 1%)
 
@@ -993,7 +993,7 @@ De 5 mest frekventa <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 <code>Verb</code> tokens har följande värden av <code>Förkortning</code>:
 
 - <code>AN</code> (29; < 1%)
-- <code>&lt;saknas&gt;</code> (380 205; 100%)
+- <code>&lt;saknas&gt;</code> (380 206; 100%)
 
 ##### Verb och Modus
 
@@ -1002,16 +1002,16 @@ De 5 mest frekventa <code>Verb</code> tokens: <code>är</code>, <code>har</code>
 <code>Verb</code> tokens har följande värden av <code>Modus</code>:
 
 - <code>KON</code> (162; < 1%)
-- <code>&lt;saknas&gt;</code> (380 072; 100%)
+- <code>&lt;saknas&gt;</code> (380 073; 100%)
 
 ##### Verb och Tempus
 
-380 205 <code>Verb</code> tokens (100% av alla <code>Verb</code> tokens) har <code>Tempus</code>.
+380 206 <code>Verb</code> tokens (100% av alla <code>Verb</code> tokens) har <code>Tempus</code>.
 
 <code>Verb</code> tokens har följande värden av <code>Tempus</code>:
 
 - <code>PRS</code> (220 532; 58%)
-- <code>INF</code> (115 040; 30%)
+- <code>INF</code> (115 041; 30%)
 - <code>PRT</code> (22 687; 6%)
 - <code>SUP</code> (20 199; 5%)
 - <code>IMP</code> (1 747; < 1%)
@@ -1032,7 +1032,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-1 090 942 tokens (18%) har ett icke-tomt värde av <code>Bestämdhet</code>.
+1 090 940 tokens (18%) har ett icke-tomt värde av <code>Bestämdhet</code>.
  Detta särdrag är använt tillsammans med 11 ordklasser:
 <table>
 <thead>
@@ -1045,12 +1045,12 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">695 901</td>
+<td align="right">695 900</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132 550</td>
+<td align="right">132 549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1099,12 +1099,12 @@ Denna korpus innehåller följande särdrag:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1 090 942</td>
+<td align="right">1 090 940</td>
 <td align="right">18%</td>
 </tbody>
 </table>
 
- 90 355 tokens (8%) har multipla värden av <code>Bestämdhet</code>.
+ 90 354 tokens (8%) har multipla värden av <code>Bestämdhet</code>.
 
 </details>
 
@@ -1116,7 +1116,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-380 205 tokens (6%) har ett icke-tomt värde av <code>Diates</code>.
+380 206 tokens (6%) har ett icke-tomt värde av <code>Diates</code>.
  Detta särdrag är använt tillsammans med 1 ordklasser:
 <table>
 <thead>
@@ -1129,7 +1129,7 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>VB</code></td>
-<td align="right">380 205</td>
+<td align="right">380 206</td>
 <td align="right">6%</td>
 </tr>
 </tbody>
@@ -1202,7 +1202,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-1 095 800 tokens (19%) har ett icke-tomt värde av <code>Genus</code>.
+1 095 798 tokens (19%) har ett icke-tomt värde av <code>Genus</code>.
  Detta särdrag är använt tillsammans med 10 ordklasser:
 <table>
 <thead>
@@ -1215,12 +1215,12 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">700 945</td>
+<td align="right">700 944</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132 550</td>
+<td align="right">132 549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1264,12 +1264,12 @@ Denna korpus innehåller följande särdrag:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1 095 800</td>
+<td align="right">1 095 798</td>
 <td align="right">19%</td>
 </tbody>
 </table>
 
- 157 211 tokens (14%) har multipla värden av <code>Genus</code>.
+ 157 210 tokens (14%) har multipla värden av <code>Genus</code>.
 
 </details>
 
@@ -1310,7 +1310,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-1 169 195 tokens (20%) har ett icke-tomt värde av <code>Kasus</code>.
+1 169 194 tokens (20%) har ett icke-tomt värde av <code>Kasus</code>.
  Detta särdrag är använt tillsammans med 6 ordklasser:
 <table>
 <thead>
@@ -1323,7 +1323,7 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">700 746</td>
+<td align="right">700 745</td>
 <td align="right">12%</td>
 </tr>
 <tr>
@@ -1333,12 +1333,12 @@ Denna korpus innehåller följande särdrag:
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132 550</td>
+<td align="right">132 549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
 <td><code>PM</code></td>
-<td align="right">105 539</td>
+<td align="right">105 540</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1352,7 +1352,7 @@ Denna korpus innehåller följande särdrag:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1 169 195</td>
+<td align="right">1 169 194</td>
 <td align="right">20%</td>
 </tbody>
 </table>
@@ -1367,7 +1367,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-160 881 tokens (3%) har ett icke-tomt värde av <code>Komparation</code>.
+160 879 tokens (3%) har ett icke-tomt värde av <code>Komparation</code>.
  Detta särdrag är använt tillsammans med 2 ordklasser:
 <table>
 <thead>
@@ -1380,16 +1380,16 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132 550</td>
+<td align="right">132 549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
 <td><code>AB</code></td>
-<td align="right">28 331</td>
+<td align="right">28 330</td>
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">160 881</td>
+<td align="right">160 879</td>
 <td align="right">3%</td>
 </tbody>
 </table>
@@ -1433,7 +1433,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-1 090 756 tokens (18%) har ett icke-tomt värde av <code>Numerus</code>.
+1 090 754 tokens (18%) har ett icke-tomt värde av <code>Numerus</code>.
  Detta särdrag är använt tillsammans med 10 ordklasser:
 <table>
 <thead>
@@ -1446,12 +1446,12 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>NN</code></td>
-<td align="right">695 901</td>
+<td align="right">695 900</td>
 <td align="right">12%</td>
 </tr>
 <tr>
 <td><code>JJ</code></td>
-<td align="right">132 550</td>
+<td align="right">132 549</td>
 <td align="right">2%</td>
 </tr>
 <tr>
@@ -1495,7 +1495,7 @@ Denna korpus innehåller följande särdrag:
 <td align="right">&lt; 1%</td>
 </tr>
 <td>Σ</td>
-<td align="right">1 090 756</td>
+<td align="right">1 090 754</td>
 <td align="right">18%</td>
 </tbody>
 </table>
@@ -1572,7 +1572,7 @@ Denna korpus innehåller följande särdrag:
 
 </summary>
 
-380 205 tokens (6%) har ett icke-tomt värde av <code>Tempus</code>.
+380 206 tokens (6%) har ett icke-tomt värde av <code>Tempus</code>.
  Detta särdrag är använt tillsammans med 1 ordklasser:
 <table>
 <thead>
@@ -1585,7 +1585,7 @@ Denna korpus innehåller följande särdrag:
 <tbody>
 <tr>
 <td><code>VB</code></td>
-<td align="right">380 205</td>
+<td align="right">380 206</td>
 <td align="right">6%</td>
 </tr>
 </tbody>
@@ -1603,10 +1603,10 @@ Denna korpus innehåller följande särdrag:
 
 Ordklassernas särdrag | Frequency | Percent
 --- | ---: | ---:
-AB | 70 514 | 2,43%
+AB | 70 515 | 2,43%
 AB.AN | 22 495 | 0,78%
 AB.KOM | 8 986 | 0,31%
-AB.POS | 15 456 | 0,53%
+AB.POS | 15 455 | 0,53%
 AB.SUV | 3 889 | 0,13%
 DT.MAS.SIN.DEF | 1 | < 0,01%
 DT.NEU.SIN.DEF | 9 600 | 0,33%
@@ -1630,22 +1630,22 @@ HP.NEU.SIN.IND | 3 996 | 0,14%
 HP.UTR+NEU.PLU.IND | 205 | < 0,01%
 HP.UTR.SIN.IND | 263 | < 0,01%
 HS.DEF | 186 | < 0,01%
-IE | 45 309 | 1,56%
+IE | 45 310 | 1,56%
 IN | 843 | 0,03%
 JJ.AN | 19 | < 0,01%
 JJ.KOM.UTR+NEU.SIN+PLU.IND+DEF.NOM | 10 871 | 0,38%
 JJ.POS.MAS.SIN.DEF.GEN | 95 | < 0,01%
 JJ.POS.MAS.SIN.DEF.NOM | 268 | < 0,01%
 JJ.POS.NEU.SIN.IND+DEF.NOM | 375 | 0,01%
-JJ.POS.NEU.SIN.IND.NOM | 17 524 | 0,60%
+JJ.POS.NEU.SIN.IND.NOM | 17 525 | 0,60%
 JJ.POS.UTR+NEU.PLU.IND+DEF.GEN | 231 | < 0,01%
-JJ.POS.UTR+NEU.PLU.IND+DEF.NOM | 43 477 | 1,50%
+JJ.POS.UTR+NEU.PLU.IND+DEF.NOM | 43 476 | 1,50%
 JJ.POS.UTR+NEU.PLU.IND.NOM | 4 954 | 0,17%
 JJ.POS.UTR+NEU.SIN+PLU.IND+DEF.NOM | 3 306 | 0,11%
 JJ.POS.UTR+NEU.SIN.DEF.GEN | 29 | < 0,01%
 JJ.POS.UTR+NEU.SIN.DEF.NOM | 16 663 | 0,58%
 JJ.POS.UTR.SIN.IND+DEF.NOM | 430 | 0,01%
-JJ.POS.UTR.SIN.IND.NOM | 31 587 | 1,09%
+JJ.POS.UTR.SIN.IND.NOM | 31 586 | 1,09%
 JJ.SUV.MAS.SIN.DEF.NOM | 1 | < 0,01%
 JJ.SUV.UTR+NEU.PLU.DEF.NOM | 187 | < 0,01%
 JJ.SUV.UTR+NEU.PLU.IND.NOM | 28 | < 0,01%
@@ -1653,40 +1653,40 @@ JJ.SUV.UTR+NEU.SIN+PLU.DEF.NOM | 2 228 | 0,08%
 JJ.SUV.UTR+NEU.SIN+PLU.IND.NOM | 296 | 0,01%
 KN | 118 118 | 4,08%
 KN.AN | 24 | < 0,01%
-MAD | 131 796 | 4,55%
-MID | 101 627 | 3,51%
+MAD | 131 798 | 4,55%
+MID | 101 620 | 3,51%
 NN.-.-.-.- | 206 | < 0,01%
 NN.AN | 36 022 | 1,24%
 NN.NEU.PLU.DEF.GEN | 864 | 0,03%
 NN.NEU.PLU.DEF.NOM | 12 373 | 0,43%
 NN.NEU.PLU.IND.GEN | 1 054 | 0,04%
-NN.NEU.PLU.IND.NOM | 42 857 | 1,48%
+NN.NEU.PLU.IND.NOM | 42 858 | 1,48%
 NN.NEU.SIN.DEF.GEN | 7 186 | 0,25%
-NN.NEU.SIN.DEF.NOM | 59 079 | 2,04%
+NN.NEU.SIN.DEF.NOM | 59 078 | 2,04%
 NN.NEU.SIN.IND.GEN | 703 | 0,02%
-NN.NEU.SIN.IND.NOM | 112 305 | 3,88%
+NN.NEU.SIN.IND.NOM | 112 306 | 3,88%
 NN.UTR.-.-.- | 199 | < 0,01%
 NN.UTR.-.-.SMS | 4 845 | 0,17%
 NN.UTR.PLU.DEF.GEN | 3 429 | 0,12%
 NN.UTR.PLU.DEF.NOM | 25 974 | 0,90%
 NN.UTR.PLU.IND.GEN | 3 129 | 0,11%
-NN.UTR.PLU.IND.NOM | 101 242 | 3,49%
+NN.UTR.PLU.IND.NOM | 101 241 | 3,49%
 NN.UTR.SIN.DEF.GEN | 14 777 | 0,51%
 NN.UTR.SIN.DEF.NOM | 123 354 | 4,26%
 NN.UTR.SIN.IND.GEN | 2 334 | 0,08%
-NN.UTR.SIN.IND.NOM | 185 241 | 6,39%
-PAD | 94 001 | 3,24%
+NN.UTR.SIN.IND.NOM | 185 240 | 6,39%
+PAD | 94 006 | 3,24%
 PC.PRF.MAS.SIN.DEF.GEN | 17 | < 0,01%
 PC.PRF.MAS.SIN.DEF.NOM | 42 | < 0,01%
-PC.PRF.NEU.SIN.IND.NOM | 5 677 | 0,20%
+PC.PRF.NEU.SIN.IND.NOM | 5 676 | 0,20%
 PC.PRF.UTR+NEU.PLU.IND+DEF.GEN | 12 | < 0,01%
 PC.PRF.UTR+NEU.PLU.IND+DEF.NOM | 13 552 | 0,47%
 PC.PRF.UTR+NEU.SIN.DEF.NOM | 2 721 | 0,09%
-PC.PRF.UTR.SIN.IND.NOM | 9 692 | 0,33%
+PC.PRF.UTR.SIN.IND.NOM | 9 693 | 0,33%
 PC.PRS.UTR+NEU.SIN+PLU.IND+DEF.NOM | 15 442 | 0,53%
 PL | 15 479 | 0,53%
 PM.GEN | 3 257 | 0,11%
-PM.NOM | 102 272 | 3,53%
+PM.NOM | 102 273 | 3,53%
 PM.SMS | 10 | < 0,01%
 PN.MAS.SIN.DEF.SUB+OBJ | 31 | < 0,01%
 PN.NEU.SIN.DEF.SUB+OBJ | 45 255 | 1,56%
@@ -1714,11 +1714,11 @@ RG.SMS | 11 | < 0,01%
 RG.UTR.SIN.IND.NOM | 1 | < 0,01%
 RO.MAS.SIN.IND+DEF.NOM | 5 | < 0,01%
 RO.NOM | 2 890 | 0,10%
-SN | 53 616 | 1,85%
+SN | 53 615 | 1,85%
 UO | 2 269 | 0,08%
 VB.AN | 29 | < 0,01%
 VB.IMP.AKT | 1 747 | 0,06%
-VB.INF.AKT | 95 213 | 3,29%
+VB.INF.AKT | 95 214 | 3,29%
 VB.INF.SFO | 19 827 | 0,68%
 VB.KON.PRS.AKT | 44 | < 0,01%
 VB.KON.PRT.AKT | 118 | < 0,01%

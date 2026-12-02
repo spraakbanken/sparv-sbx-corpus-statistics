@@ -347,8 +347,6 @@ class _Counts:
         for group, group_stats in partial["stats"].items():
             target = self.stats[group]
             for key, value in group_stats.items():
-                if key.endswith(_LENGTH_OF_WORDS):
-                    value = self._length_of_new_words(key, partial)  # noqa: PLW2901
                 if key not in target:
                     target[key] = value
                 elif value.num_values:
@@ -365,33 +363,14 @@ class _Counts:
         ):
             _add_counts(getattr(self, name), partial[name])
 
-    def _length_of_new_words(self, key: str, partial: dict[str, Any]) -> RunningMeanVar:
-        """Calculate the "length (of words)" stats of a source file, counting only words that are new to the corpus.
-
-        When counting, the length of each word is only added the first time the word occurs (plus 0 for each empty
-        value), so words seen in earlier source files must not be added again.
-        """
-        attribute_name = key.removesuffix(_LENGTH_OF_WORDS)
-        partial_words = partial["attribute_stats"][attribute_name][WORDS]
-        known_words = self.attribute_stats.get(attribute_name, {}).get(WORDS, {})
-        result = RunningMeanVar(num_values=partial_words.get(EMPTY, 0))
-        for word in partial_words:
-            if word != EMPTY and word not in known_words:
-                result.push(float(len(word)))
-        return result
-
     def _merge_attribute_stats(self, partial: dict[str, dict[str, dict[str, int]]]) -> None:
         """Add attribute stats. Words are only counted once for the whole corpus (except empty values)."""
         for attribute_name, kinds in partial.items():
             target = self.attribute_stats.setdefault(attribute_name, {})
             for kind, values in kinds.items():
                 target_values = target.setdefault(kind, {})
-                once_per_corpus = kind in {WORDS, WORDS_NON_EMPTY}
                 for value, count in values.items():
-                    if once_per_corpus and value != EMPTY:
-                        target_values.setdefault(value, count)
-                    else:
-                        target_values[value] = target_values.get(value, 0) + count
+                    target_values[value] = target_values.get(value, 0) + count
 
 
 def _count_source_file(source_file: str, selection: _Selection, token: Any) -> _Counts:
@@ -490,13 +469,13 @@ def _count_source_file(source_file: str, selection: _Selection, token: Any) -> _
                                     continue
                                 if word_ not in attribute_stats[WORDS]:
                                     attribute_stats[WORDS][word_] = 0
-                                    if word_ not in attribute_stats[WORDS_NON_EMPTY]:
-                                        attribute_stats[WORDS_NON_EMPTY][word_] = 0
-                                        attribute_stats[WORDS][word_] += 1
-                                        attribute_stats[WORDS_NON_EMPTY][word_] += 1
-                                        stats[attribute_name][f"{attribute.name} length (of words)"].push(
-                                            float(len(word_))
-                                        )
+
+                                attribute_stats[WORDS][word_] += 1
+                                stats[attribute_name][f"{attribute.name} length (of words)"].push(float(len(word_)))
+                                if word_ not in attribute_stats[WORDS_NON_EMPTY]:
+                                    attribute_stats[WORDS_NON_EMPTY][word_] = 0
+
+                                attribute_stats[WORDS_NON_EMPTY][word_] += 1
                                 stats[attribute_name][f"{attribute.name} length (of non-empty words)"].push(
                                     float(len(word_))
                                 )
