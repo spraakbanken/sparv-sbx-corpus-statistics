@@ -3,10 +3,8 @@
 annotated-types==0.8.0
     # via pydantic
 appdirs==1.4.4
-    # via
-    #   snakemake
-    #   sparv
-argcomplete==3.7.2
+    # via sparv
+argcomplete==3.8.0
     # via sparv
 argparse-dataclass==2.0.0
     # via
@@ -19,13 +17,13 @@ attrs==26.1.0
     #   referencing
     #   running-stats
     #   sparv-sbx-corpus-statistics
-certifi==2026.7.22
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via nltk
-cloudpickle==3.1.2
+cloudpickle==3.1.3
     # via joblib
 colorama==0.4.6 ; sys_platform == 'win32'
     # via
@@ -33,23 +31,23 @@ colorama==0.4.6 ; sys_platform == 'win32'
     #   tqdm
 conda-inject==1.3.2
     # via snakemake
-configargparse==1.8.0
+configargparse==1.10.2
     # via
     #   snakemake
     #   snakemake-interface-common
 connection-pool==0.0.3
     # via snakemake
-coverage==7.16.2
+coverage==7.17.5
     # via pytest-cov
-cuda-bindings==13.4.3 ; python_full_version < '3.15' and sys_platform == 'linux'
+cuda-bindings==13.5.0 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via torch
-cuda-pathfinder==1.8.2 ; python_full_version < '3.15' and sys_platform == 'linux'
+cuda-pathfinder==1.9.1 ; python_full_version < '3.15' and sys_platform == 'linux'
     # via cuda-bindings
-cuda-toolkit==13.0.3.0 ; sys_platform == 'linux'
+cuda-toolkit==13.2.2 ; sys_platform == 'linux'
     # via torch
 defusedxml==0.7.1
     # via nltk
-docutils==0.23
+docutils==0.22.4
     # via snakemake
 docx2python==1.27.1
     # via sparv
@@ -59,15 +57,15 @@ dpath==2.2.0
     #   yte
 emoji==2.16.0
     # via stanza
-fastjsonschema==2.22.2
+fastjsonschema==2.22.3
     # via nbformat
-filelock==4.0.7
+filelock==4.3.1
     # via torch
 fsspec==2026.9.0
     # via torch
 gitdb==4.0.12
     # via gitpython
-gitpython==3.2.0
+gitpython==3.2.1
     # via snakemake
 greenlet==3.5.6 ; platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'
     # via sqlalchemy
@@ -79,7 +77,7 @@ idna==3.20
     # via requests
 immutables==0.21
     # via snakemake
-iniconfig==2.3.0
+iniconfig==2.3.1
     # via pytest
 jinja2==3.1.6
     # via
@@ -91,17 +89,17 @@ jsonschema==4.26.0
     # via
     #   nbformat
     #   snakemake
-jsonschema-rs==0.46.0
+jsonschema-rs==0.61.2
     # via sparv
 jsonschema-specifications==2025.9.1
     # via jsonschema
 jupyter-core==5.9.1
     # via nbformat
-markdown==3.11
+markdown==3.11.3
     # via sparv
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via rich
-markupsafe==3.0.3
+markupsafe==3.0.4
     # via jinja2
 mdurl==0.1.2
     # via markdown-it-py
@@ -117,40 +115,40 @@ networkx==3.7 ; python_full_version >= '3.12'
     # via
     #   stanza
     #   torch
-nltk==3.10.3
+nltk==3.10.4
     # via sparv
 numpy==2.4.6 ; python_full_version < '3.12'
     # via
     #   sparv-sbx-corpus-statistics
     #   stanza
-numpy==2.5.3 ; python_full_version >= '3.12'
+numpy==2.5.5 ; python_full_version >= '3.12'
     # via
     #   sparv-sbx-corpus-statistics
     #   stanza
-nvidia-cublas==13.1.1.3 ; sys_platform == 'linux'
+nvidia-cublas==13.4.1.3 ; sys_platform == 'linux'
     # via
     #   cuda-toolkit
     #   nvidia-cudnn-cu13
     #   nvidia-cusolver
-nvidia-cuda-cupti==13.0.85 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cuda-cccl==13.3.5.0.6 ; sys_platform == 'linux'
+    # via nvidia-nvshmem-cu13
+nvidia-cuda-cupti==13.2.86 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
-nvidia-cuda-nvrtc==13.0.88 ; sys_platform == 'linux'
+nvidia-cuda-nvrtc==13.2.86 ; sys_platform == 'linux'
     # via
     #   cuda-toolkit
     #   nvidia-cublas
-nvidia-cuda-runtime==13.0.96 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cuda-runtime==13.2.86 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
-nvidia-cudnn-cu13==9.24.0.43 ; sys_platform == 'linux'
+nvidia-cudnn-cu13==9.26.0.51 ; sys_platform == 'linux'
     # via torch
-nvidia-cufft==12.0.0.61 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cufft==12.2.0.57 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
-nvidia-cufile==1.15.1.6 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cufile==1.17.1.22 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
-nvidia-curand==10.4.0.35 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cusolver==12.2.0.11 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
-nvidia-cusolver==12.0.4.66 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
-    # via cuda-toolkit
-nvidia-cusparse==12.6.3.3 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-cusparse==12.7.10.12 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via
     #   cuda-toolkit
     #   nvidia-cusolver
@@ -158,15 +156,15 @@ nvidia-cusparselt-cu13==0.8.1 ; sys_platform == 'linux'
     # via torch
 nvidia-nccl-cu13==2.30.7 ; sys_platform == 'linux'
     # via torch
-nvidia-nvjitlink==13.4.92 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-nvjitlink==13.5.37 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via
     #   cuda-toolkit
     #   nvidia-cufft
     #   nvidia-cusolver
     #   nvidia-cusparse
-nvidia-nvshmem-cu13==3.4.5 ; sys_platform == 'linux'
+nvidia-nvshmem-cu13==3.7.2 ; sys_platform == 'linux'
     # via torch
-nvidia-nvtx==13.0.85 ; (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')
+nvidia-nvtx==13.2.86 ; (platform_machine == 'aarch64' or platform_machine == 'x86_64') and sys_platform == 'linux'
     # via cuda-toolkit
 packaging==25.0
     # via
@@ -174,9 +172,11 @@ packaging==25.0
     #   snakemake
     #   snakemake-interface-common
     #   sparv
-platformdirs==4.12.2
-    # via jupyter-core
-pluggy==1.6.0
+platformdirs==4.14.8
+    # via
+    #   jupyter-core
+    #   snakemake
+pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
@@ -192,28 +192,28 @@ pulp==3.3.2
     # via snakemake
 pycountry==26.2.16
     # via sparv
-pydantic==2.13.5
+pydantic==2.14.4
     # via sqlmodel
-pydantic-core==2.46.5
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.21.0
     # via
     #   pytest
     #   rich
-pypdfium2==5.13.0
+pypdfium2==5.15.2
     # via sparv
 pyreadline3==3.5.6 ; sys_platform == 'win32'
     # via humanfriendly
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   pytest-cov
     #   syrupy
 pytest-cov==7.1.0
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via sparv
 python-json-logger==4.2.0
     # via sparv
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   conda-inject
     #   snakemake
@@ -226,7 +226,7 @@ referencing==0.37.0
     #   jsonschema
     #   jsonschema-specifications
     #   snakemake
-regex==2026.9.29
+regex==2026.11.24
     # via nltk
 requests==2.34.2
     # via
@@ -239,22 +239,20 @@ rich==15.0.0
     #   sparv
 rich-argparse==1.8.0
     # via sparv
-rpds-py==2026.6.3
+rpds-py==2026.9.1
     # via
     #   jsonschema
     #   referencing
-ruff==0.16.9
-running-stats==0.2.0
+ruff==0.17.6
+running-stats==0.3.0
     # via sparv-sbx-corpus-statistics
-setuptools==84.0.0
+setuptools==84.2.1
     # via torch
-six==1.17.0
-    # via python-dateutil
 smart-open==7.7.1
     # via snakemake
 smmap==5.0.3
     # via gitdb
-snakemake==9.19.0
+snakemake==9.27.2
     # via sparv
 snakemake-interface-common==1.23.0
     # via
@@ -274,22 +272,22 @@ snakemake-interface-scheduler-plugins==2.0.2
     # via snakemake
 snakemake-interface-storage-plugins==4.4.1
     # via snakemake
-sparv @ git+https://github.com/spraakbanken/sparv@cde410113ef3d696a1013076c3dc375b13eea17c
+sparv @ git+https://github.com/spraakbanken/sparv@4a7f36ba68e6d6ca32ae92a28389d7809aeb57aa
     # via sparv-sbx-corpus-statistics
-sqlalchemy==2.0.54
+sqlalchemy==2.0.58
     # via sqlmodel
 sqlmodel==0.0.37
     # via snakemake
 stanza==1.10.1
     # via sparv
-strenum==0.4.15
+strenum==0.5.0
     # via sparv-sbx-corpus-statistics
 sympy==1.14.0
     # via torch
-syrupy==6.1.1
+syrupy==7.0.3
 tabulate==0.10.0
     # via snakemake
-tenacity==9.1.4
+tenacity==9.2.1
     # via
     #   snakemake
     #   snakemake-interface-storage-plugins
@@ -298,9 +296,7 @@ throttler==1.2.3
     #   snakemake
     #   snakemake-interface-executor-plugins
     #   snakemake-interface-storage-plugins
-tomli==2.4.1 ; python_full_version <= '3.11'
-    # via coverage
-torch==2.14.0
+torch==2.15.0
     # via
     #   sparv
     #   stanza
@@ -312,9 +308,9 @@ traitlets==5.16.1
     # via
     #   jupyter-core
     #   nbformat
-triton==3.8.0 ; python_full_version < '3.15' and sys_platform == 'linux'
+triton==3.9.0 ; python_full_version < '3.16' and sys_platform == 'linux'
     # via torch
-ty==0.0.84
+ty==0.0.110
 typing-extensions==4.16.0
     # via
     #   pydantic
@@ -323,13 +319,15 @@ typing-extensions==4.16.0
     #   sqlalchemy
     #   torch
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via pydantic
+tzdata==2026.6
+    # via python-dateutil
 urllib3==2.8.0
     # via requests
-wcwidth==0.9.1
+wcwidth==0.9.5
     # via prompt-toolkit
-wrapt==2.5.0
+wrapt==2.5.2
     # via
     #   smart-open
     #   snakemake

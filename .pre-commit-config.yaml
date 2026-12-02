@@ -10,6 +10,7 @@ repos:
     rev: "0.13.7"
     hooks:
       - id: uv-lock
+        groups: ["lock"]
       - id: uv-export
         args:
           [
@@ -19,6 +20,7 @@ repos:
             "--no-emit-project",
             "--output-file=tests/requirements-testing.lock",
           ]
+        groups: ["lock"]
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
     hooks:
