@@ -157,6 +157,7 @@ snapshot-update:
 
 ### === project targets below this line ===
 
+## test the large example segreg-rd-bet
 test-example-segreg-rd-bet:
 	rm -rf examples/rd-segreg/segreg-rd-bet/export/sbx_corpus_statistics.stat_highlights
 	cd examples/rd-segreg/segreg-rd-bet; ${INVENV} sparv run --stats
@@ -165,13 +166,18 @@ test-example-segreg-rd-bet:
 	${DIFF} assets/stat_highlights_en_segreg-rd-bet.gold.md \
 	    examples/rd-segreg/segreg-rd-bet/export/sbx_corpus_statistics.stat_highlights/stat_highlights_en_segreg-rd-bet.md
 
+## clean example segreg-rd-bet
+clean-example-segreg-rd-bet:
+	cd examples/rd-segreg/segreg-rd-bet; ${INVENV} sparv clean
+
+## update snapshots for the example segreg-rd-bet
 update-example-segreg-rd-bet-snapshot:
 	cp examples/rd-segreg/segreg-rd-bet/export/sbx_corpus_statistics.stat_highlights/stat_highlights_sv_segreg-rd-bet.md \
 	    assets/stat_highlights_sv_segreg-rd-bet.gold.md
 	cp examples/rd-segreg/segreg-rd-bet/export/sbx_corpus_statistics.stat_highlights/stat_highlights_en_segreg-rd-bet.md \
 	    assets/stat_highlights_en_segreg-rd-bet.gold.md
 
-
+## test the example small
 test-example-small:
 	rm -rf examples/small/export/sbx_corpus_statistics.stat_highlights
 	cd examples/small; ${INVENV} sparv run --stats
@@ -180,6 +186,11 @@ test-example-small:
 	${DIFF} assets/small/stat_highlights_en_small.gold.md \
 	    examples/small/export/sbx_corpus_statistics.stat_highlights/stat_highlights_en_small.md
 
+## clean example small
+clean-example-small:
+	cd examples/small; ${INVENV} sparv clean
+
+## update snapshots for the example small
 update-example-small-snapshot: \
 	assets/small/stat_highlights_en_small.gold.md \
 	assets/small/stat_highlights_sv_small.gold.md
@@ -188,6 +199,7 @@ assets/small/%.gold.md: \
 	examples/small/export/sbx_corpus_statistics.stat_highlights/%.md
 	@cp $< $@
 
+## test the example without-annotations
 test-example-without-annotations:
 	rm -rf examples/without-annotations/export/sbx_corpus_statistics.stat_highlights
 	cd examples/without-annotations; ${INVENV} sparv run --stats
@@ -196,6 +208,11 @@ test-example-without-annotations:
 	${DIFF} assets/without-annotations/stat_highlights_en_without-annotations.gold.md \
 	    examples/without-annotations/export/sbx_corpus_statistics.stat_highlights/stat_highlights_en_without-annotations.md
 
+## clean example without-annotations
+clean-example-without-annotations:
+	cd examples/without-annotations; ${INVENV} sparv clean
+
+## update snapshots for the example without-annotations
 update-example-without-annotations-snapshot: \
 	assets/without-annotations/stat_highlights_en_without-annotations.gold.md \
 	assets/without-annotations/stat_highlights_sv_without-annotations.gold.md

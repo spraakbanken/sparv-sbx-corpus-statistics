@@ -33,16 +33,16 @@ NK value (`text:readability.nk`) | 3.57 | 0.000
 
 ## Top 10 base forms
 
-1. arbetsmarknadsutskott
-2. s
-3. betänkande
-4. utgiftsområde
-5. jämställdhet
-6. och
-7. nyanländ
-8. invandrare
-9. etablering
-10. sammanfattning
+1. och
+2. i
+3. den
+4. utskott
+5. en
+6. förslag
+7. att
+8. anslag
+9. utgiftsområde
+10. föreslå
 
 ## POS Tags
 
